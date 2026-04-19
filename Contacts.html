@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контакты</title>
+    <link rel="stylesheet" href="assets/style/style.css">
 </head>
 <body>
     <header>
@@ -17,51 +18,54 @@
     </header>
 
     <main>
-        <h2>Contact Us</h2>
-        <p>Свяжитесь</p>
+        <h2 class="contact-title">Contact Us</h2>
+        <p class="text-paragraph">Свяжитесь</p>
         
         <img src="https://via.placeholder.com/350x200" alt="Офис" width="350">
         
-        <h4>Address</h4>
-        <p>Москва</p>
+        <h4 class="subsection-title">Address</h4>
+        <p class="text-paragraph">Москва</p>
         
-        <h4>Phone</h4>
+        <h4 class="subsection-title">Phone</h4>
         <ul>
             <li>+7 (999) 111-22-33</li>
             <li>+7 (999) 444-55-66</li>
         </ul>
         
-        <h4>Online service</h4>
+        <h4 class="subsection-title">Online service</h4>
         <ul>
             <li><a href="https://example.com">example.com</a></li>
             <li><a href="mailto:info@example.com">info@example.com</a></li>
         </ul>
         
-        <h4>Send us message</h4>
-        <form>
+        <h4 class="subsection-title">Send us message</h4>
+
+        <div class="form-container">
+    <form>
             <label>Full Name</label><br>
-            <input type="text" name="name"><br><br>
+            <input class="form-field" type="text" name="name"><br><br>
             
             <label>Email</label><br>
-            <input type="email" name="email"><br><br>
+            <input class="form-field" type="email" name="email"><br><br>
             
             <label>Message</label><br>
-            <textarea name="message" rows="5" cols="30"></textarea><br><br>
+            <textarea class="form-field" name="message" rows="5" cols="30"></textarea><br><br>
             
-            <button type="submit">submit</button>
-        </form>
+            <button class="submit-btn" type="submit">submit</button>
+    </form>
+</div>
     </main>
 
     <footer>
-        <h3>Контакты</h3>
-        <p>Свяжитесь с нами удобным способом</p>
+        <h3 class="section-title">Контакты</h3>
+        <p class="text-paragraph">Свяжитесь с нами удобным способом</p>
         <hr>
         <ul>
             <li>г. Москва, ул. Примерная</li>
             <li>+7 (999) 123-45-67</li>
             <li>info@example.com</li>
         </ul>
-        <p>Все права защищены</p>
+        <p class="text-paragraph">Все права защищены</p>
     </footer>
 </body>
 </html>

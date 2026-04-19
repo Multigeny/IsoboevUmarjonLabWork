@@ -9,3 +9,73 @@
 .test {
     color: red !important;
 }
+
+
+/* Для всех параграфов */
+.text-paragraph {
+    font-size: 16px;
+    line-height: 26px;
+    color: #1F3F68;
+}
+
+/* Для заголовка huy1 */
+.main-title {
+    font-size: 64px;
+    color: #1F3F68;
+}
+
+/* Для заголовка h2 на странице контактов */
+.contacts-title {
+    font-weight: 500;
+    font-size: 44px;
+    text-align: center;
+}
+
+/* Для заголовков h3 */
+.section-title {
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Для заголовков h4 */
+.subsection-title {
+    font-size: 20px;
+    line-height: 30px;
+    color: #1F3F68;
+}
+
+/* Для полей ввода */
+.form-field {
+    border: 1px solid #356EAD;
+    box-sizing: border-box;
+    border-radius: 10px;
+    opacity: 0.4;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Для кнопки отправки */
+.submit-btn {
+    background: #5A98D0;
+    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.form-container {
+    background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=600');
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    border-radius: 20px;
+}
