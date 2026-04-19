@@ -57,25 +57,83 @@
 
 /* Для кнопки отправки */
 .submit-btn {
-    background: #5A98D0;
+    background: linear-gradient(90deg, #5A98D0 0%, #8E6CBF 100%);
     box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
-    border-radius: 10px;
+    border-radius: 20px;
     font-weight: 500;
     font-size: 16px;
     line-height: 26px;
     text-align: center;
     color: #FFFFFF;
     text-transform: uppercase;
-    padding: 15px 30px;
+    padding: 15px 60px;
     border: none;
     cursor: pointer;
 }
 
 
+
+
+/* Контейнер хлебных крошек */
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    flex-wrap: wrap;
+}
+
+/* Каждый элемент (включая разделитель) */
+.breadcrumb-item {
+    display: inline-block;
+    padding: 18px 26px;
+    background: linear-gradient(135deg, #1a4d3b 0%, #e0e0e0 100%);
+    border-radius: 0px 30px 30px 0px;  
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Ссылки (Главная) */
+.breadcrumb-item a, 
+a.breadcrumb-item {
+    background: linear-gradient(135deg, #04472f 0%, #ffffff 100%);
+    margin: -20px;
+    position: relative;
+}
+
+
+/* Текущий элемент (Контакты) — самый светлый */
+.breadcrumb-item.current {
+    background: linear-gradient(135deg, #1a4d3b 0%, #ffffff 100%);
+    font-weight: 600;
+    cursor: default;
+}
+
+/* При наведении на ссылку */
+.breadcrumb-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, #2a6e52 0%, #7abf9e 100%);
+    color: white;
+}
+
+
+/* Контейнер формы с фоновым изображением */
 .form-container {
-    background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=600');
+    background-image: url('src\assets\img\img.webp');
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     padding: 30px;
     border-radius: 20px;
+}
+
+/* Чтобы текст был читаемым на фоне — добавим полупрозрачную подложку */
+.form-container form {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 25px;
+    border-radius: 15px;
 }
