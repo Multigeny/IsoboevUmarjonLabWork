@@ -11,117 +11,306 @@
 }
 
 
-/* Для всех параграфов */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+.section-divider,
+.footer-divider {
+    margin: 30px 0;
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, #5A98D0, #8E6CBF);
+}
+
+
 .text-paragraph {
     font-size: 16px;
     line-height: 26px;
     color: #1F3F68;
 }
 
-/* Для заголовка huy1 */
 .main-title {
     font-size: 64px;
     color: #1F3F68;
+    margin-bottom: 20px;
 }
 
-/* Для заголовка h2 на странице контактов */
 .contacts-title {
     font-weight: 500;
     font-size: 44px;
     text-align: center;
+    margin-bottom: 20px;
 }
 
-/* Для заголовков h3 */
 .section-title {
     font-size: 36px;
     text-align: center;
+    margin: 20px 0;
 }
 
-/* Для заголовков h4 */
 .subsection-title {
     font-size: 20px;
     line-height: 30px;
     color: #1F3F68;
+    margin: 15px 0 10px;
 }
 
-/* Для полей ввода */
-.form-field {
-    border: 1px solid #356EAD;
-    box-sizing: border-box;
-    border-radius: 10px;
-    opacity: 0.4;
-    padding: 10px;
-    width: 100%;
+
+
+.site-header {
+    background: linear-gradient(135deg, #e8f0fe, #d4e4fc);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.logo-area {
     margin-bottom: 15px;
 }
 
-/* Для кнопки отправки */
-.submit-btn {
-    background: linear-gradient(90deg, #5A98D0 0%, #8E6CBF 100%);
-    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
-    border-radius: 20px;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 26px;
-    text-align: center;
-    color: #FFFFFF;
-    text-transform: uppercase;
-    padding: 15px 60px;
-    border: none;
-    cursor: pointer;
+
+
+.main-navigation {
+    background: #ff6b6b;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 15px 0;
 }
 
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content: center;
+}
 
+.nav-item a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
 
+.nav-item a:hover {
+    background: white;
+    color: #ff6b6b;
+}
 
-/* Контейнер хлебных крошек */
+/* ===== ХЛЕБНЫЕ КРОШКИ ===== */
 .breadcrumbs {
     display: flex;
     align-items: center;
-    margin: 0px;
+    margin: 15px 0 0;
     flex-wrap: wrap;
 }
 
-/* Каждый элемент (включая разделитель) */
 .breadcrumb-item {
     display: inline-block;
-    padding: 18px 26px;
+    padding: 8px 16px;
     background: linear-gradient(135deg, #1a4d3b 0%, #e0e0e0 100%);
-    border-radius: 0px 30px 30px 0px;  
+    border-radius: 0px 20px 20px 0px;
     font-size: 14px;
     font-weight: 500;
     text-decoration: none;
     color: #333;
     transition: all 0.3s ease;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-/* Ссылки (Главная) */
-.breadcrumb-item a, 
-a.breadcrumb-item {
+.breadcrumb-link {
     background: linear-gradient(135deg, #04472f 0%, #ffffff 100%);
-    margin: -20px;
+    padding: 8px 16px;
     position: relative;
+    border-radius: 0px 20px 20px 0px;
+    text-decoration: none;
+    color: #04472f;
+    font-weight: 500;
+
 }
 
 
-/* Текущий элемент (Контакты) — самый светлый */
-.breadcrumb-item.current {
+.current-page {
     background: linear-gradient(135deg, #1a4d3b 0%, #ffffff 100%);
+    padding: 8px 16px;
+    margin: -15px;
+    border-radius: 0px 20px 20px 0px;
     font-weight: 600;
-    cursor: default;
-}
-
-/* При наведении на ссылку */
-.breadcrumb-item:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    background: linear-gradient(135deg, #2a6e52 0%, #7abf9e 100%);
-    color: white;
+    color: #04472f;
 }
 
 
-/* Контейнер формы с фоновым изображением */
+.main-content {
+    background: #e9f5e9;
+    padding: 25px;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+
+.welcome-section,
+.advantages-section,
+.about-section,
+.newsletter-section,
+.contact-info-section,
+.contact-form-section {
+    background: #c8e6c9;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+
+.welcome-text {
+    background: #ffeb9e;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.welcome-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+
+.advantage-card {
+    background: #ffcd94;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.advantage-card:last-child {
+    margin-bottom: 0;
+}
+
+.advantage-list {
+    margin: 15px 0 0 20px;
+    color: #1F3F68;
+}
+
+.price-form {
+    margin-top: 15px;
+}
+
+.price-form input {
+    width: 70%;
+    padding: 8px;
+    margin-right: 10px;
+}
+
+
+.history-block,
+.team-sidebar {
+    background: #ffb74d;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.history-list {
+    margin: 15px 0 0 20px;
+}
+
+.team-sidebar img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+
+.newsletter-section {
+    background: #a5d6a7;
+}
+
+.subscription-form {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.subscription-form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 500;
+}
+
+
+.office-image {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.address-block,
+.phones-block,
+.online-block {
+    background: #ffcd94;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.phones-list,
+.online-list {
+    margin-left: 20px;
+    color: #1F3F68;
+}
+
+.online-list a {
+    color: #1F3F68;
+    text-decoration: none;
+}
+
+.online-list a:hover {
+    text-decoration: underline;
+    color: #5A98D0;
+}
+
+
+.contact-sidebar {
+    background: #ffb74d;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.work-hours {
+    margin-left: 20px;
+    color: #1F3F68;
+}
+
+
+.form-field {
+    border: 1px solid #356EAD;
+    box-sizing: border-box;
+    border-radius: 10px;
+    opacity: 0.8;
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 15px;
+    font-family: inherit;
+}
+
+.form-field:focus {
+    opacity: 1;
+    outline: none;
+    border-color: #5A98D0;
+}
+
+
 .form-container {
     background-image: url('/src/assets/img/img.webp');
     background-size: cover;
@@ -131,9 +320,119 @@ a.breadcrumb-item {
     border-radius: 20px;
 }
 
-/* Чтобы текст был читаемым на фоне — добавим полупрозрачную подложку */
+
 .form-container form {
     background: rgba(255, 255, 255, 0.85);
     padding: 25px;
     border-radius: 15px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 5px;
+}
+
+.contact-form label {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+.submit-btn {
+    background: linear-gradient(90deg, #5A98D0 0%, #8E6CBF 100%);
+    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding: 12px 40px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    transform: scale(1.02);
+    box-shadow: 5px 25px 55px rgba(16, 112, 177, 0.3);
+}
+
+/* ===== ПОДВАЛ ===== */
+.site-footer {
+    background: linear-gradient(135deg, #1a4d3b, #0d2b20);
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+    margin-top: 20px;
+}
+
+.site-footer .section-title {
+    color: white;
+    text-align: left;
+}
+
+.site-footer .text-paragraph {
+    color: #ddd;
+}
+
+.footer-contacts {
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    font-style: normal;
+    margin: 15px 0;
+}
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    margin: 10px 0;
+    color: #ddd;
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 15px;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .main-title {
+        font-size: 40px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    .breadcrumb-item,
+    .breadcrumb-link,
+    .current-page {
+        padding: 5px 12px;
+        font-size: 12px;
+    }
+    
+    .form-container {
+        padding: 15px;
+    }
+    
+    .submit-btn {
+        padding: 10px 30px;
+        width: 100%;
+    }
 }

@@ -4,46 +4,151 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Главная страница</title>
-    <link rel="stylesheet" href="src\assets\styles\style.css">
+    <link rel="stylesheet" href="src/assets/styles/style.css">
 </head>
 <body>
-    <header>
-        <img src="https://via.placeholder.com/100x50" alt="Логотип" width="100">
-        <nav>
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="Contacts.html">Контакты</a></li>
+
+    <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ШАПКА -->
+    <header class="site-header">
+        <div class="logo-area">
+            <img src="https://via.placeholder.com/100x50" alt="Логотип" width="100">
+        </div>
+        
+        <!-- КРАСНЫЙ БЛОК: НАВИГАЦИЯ -->
+        <nav class="main-navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html">Главная</a></li>
+                <li class="nav-item"><a href="contacts.html">Контакты</a></li>
             </ul>
         </nav>
-        <div>
-            <span class="current">Главная</span>
+        
+        <div class="breadcrumbs">
+            <span class="current-page">Главная</span>
         </div>
     </header>
+    
+    <hr class="section-divider">
 
-    <main>
-        <h1 class="main-title">Добро пожаловать</h1>
-        <p class="text-paragraph">Это пример параграфа с произвольным текстом для демонстрации работы HTML разметки на главной странице.</p>
+    <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ОСНОВНОЕ СОДЕРЖИМОЕ -->
+    <main class="main-content">
         
-        <h3 class="section-title">Наши преимущества</h3>
-        <h4 class="subsection-title">Качество и надёжность сервиса</h4>
-        <p class="text-paragraph">Мы лучшие, а остальные хавно, выберите нас</p>
+        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ПРИВЕТСТВЕННАЯ СЕКЦИЯ -->
+        <section class="welcome-section">
+            <!-- КРАСНЫЙ БЛОК: ТЕКСТ ПРИВЕТСТВИЯ -->
+            <article class="welcome-text">
+                <h1 class="main-title">Добро пожаловать</h1>
+                <p class="text-paragraph">Это пример параграфа с произвольным текстом для демонстрации работы HTML разметки на главной странице.</p>
+            </article>
+            <!-- КРАСНЫЙ БЛОК: ИЗОБРАЖЕНИЕ -->
+            <div class="welcome-image">
+                <img src="https://via.placeholder.com/600x300" alt="Офис компании" width="100%">
+            </div>
+        </section>
         
-        <h3 class="section-title">О компании</h3>
-        <p class="text-paragraph">Более 10 лет на рынке.</p>
+        <hr class="section-divider">
+
+        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ПРЕИМУЩЕСТВА -->
+        <section class="advantages-section">
+            <h2 class="section-title">Наши преимущества</h2>
+            
+            <!-- КРАСНЫЙ БЛОК: КАРТОЧКА ПРЕИМУЩЕСТВА 1 -->
+            <article class="advantage-card">
+                <h3 class="subsection-title">Качество и надёжность сервиса</h3>
+                <p class="text-paragraph">Мы лучшие, а остальные хавно, выберите нас</p>
+                <ul class="advantage-list">
+                    <li>Высокое качество</li>
+                    <li>Надёжность 24/7</li>
+                    <li>Поддержка клиентов</li>
+                </ul>
+            </article>
+            
+            <!-- КРАСНЫЙ БЛОК: КАРТОЧКА ПРЕИМУЩЕСТВА 2 -->
+            <article class="advantage-card">
+                <h3 class="subsection-title">Индивидуальный подход</h3>
+                <p class="text-paragraph">Учитываем все пожелания клиентов и предлагаем лучшие решения</p>
+                <img src="https://via.placeholder.com/150x100" alt="Индивидуальный подход">
+            </article>
+            
+            <!-- КРАСНЫЙ БЛОК: КАРТОЧКА ПРЕИМУЩЕСТВА 3 -->
+            <article class="advantage-card">
+                <h3 class="subsection-title">Доступные цены</h3>
+                <p class="text-paragraph">Гибкая система скидок для постоянных клиентов</p>
+                <form class="price-form">
+                    <label for="price-calc">Рассчитайте стоимость:</label>
+                    <input type="text" id="price-calc" placeholder="Ваш бюджет">
+                    <button type="button">Узнать</button>
+                </form>
+            </article>
+        </section>
         
-        <hr>
+        <hr class="section-divider">
+
+        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: О КОМПАНИИ -->
+        <section class="about-section">
+            <h2 class="section-title">О компании</h2>
+            
+            <!-- КРАСНЫЙ БЛОК: ИСТОРИЯ -->
+            <article class="history-block">
+                <h3 class="subsection-title">Более 10 лет на рынке</h3>
+                <p class="text-paragraph">Мы начали свой путь в 2014 году и с тех пор постоянно растем и развиваемся.</p>
+                <ol class="history-list">
+                    <li>2014 - Открытие компании</li>
+                    <li>2017 - Расширение штата</li>
+                    <li>2020 - Выход на международный рынок</li>
+                </ol>
+            </article>
+            
+            <!-- КРАСНЫЙ БЛОК: КОМАНДА -->
+            <aside class="team-sidebar">
+                <h3 class="subsection-title">Наша команда</h3>
+                <p class="text-paragraph">Профессионалы с многолетним опытом</p>
+                <img src="https://via.placeholder.com/200x150" alt="Наша команда">
+            </aside>
+        </section>
+        
+        <hr class="section-divider">
+
+        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ФОРМА ПОДПИСКИ -->
+        <section class="newsletter-section">
+            <h2 class="section-title">Подпишитесь на новости</h2>
+            
+            <!-- КРАСНЫЙ БЛОК: ФОРМА -->
+            <form class="subscription-form">
+                <label for="sub-name">Ваше имя:</label>
+                <input type="text" id="sub-name" class="form-field" placeholder="Иван Иванов">
+                
+                <label for="sub-email">Ваш email:</label>
+                <input type="email" id="sub-email" class="form-field" placeholder="ivan@example.com">
+                
+                <button type="submit" class="submit-btn">Подписаться</button>
+            </form>
+        </section>
     </main>
+    
+    <hr class="section-divider">
 
-    <footer>
-        <h3 class="section-title">Контакты</h3>
-        <p class="text-paragraph">Свяжитесь с нами удобным способом</p>
-        <hr>
-        <ul>
-            <li>г. Москва, ул. Примерная</li>
-            <li>+7 (999) 123-45-67</li>
-            <li>info@example.com</li>
-        </ul>
-        <p class="text-paragraph">Все права защищены</p>
+    <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ПОДВАЛ -->
+    <footer class="site-footer">
+        <div class="footer-contacts">
+            <h3 class="section-title">Контакты</h3>
+            <p class="text-paragraph">Свяжитесь с нами удобным способом</p>
+            
+            <!-- КРАСНЫЙ БЛОК: СПИСОК КОНТАКТОВ -->
+            <address class="contact-info">
+                <ul class="contact-list">
+                    <li>г. Москва, ул. Примерная</li>
+                    <li>+7 (999) 123-45-67</li>
+                    <li>info@example.com</li>
+                </ul>
+            </address>
+        </div>
+        
+        <hr class="footer-divider">
+        
+        <div class="footer-copyright">
+            <p class="text-paragraph">Все права защищены</p>
+        </div>
     </footer>
+
 </body>
 </html>
