@@ -436,3 +436,43 @@ body {
         width: 100%;
     }
 }
+
+
+
+
+/* ----- Фиксированный хедер и прижатый футер ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #1F3F68;
+    color: white;
+    padding: 20px;
+    z-index: 100;
+}
+
+.content {
+    flex: 1;
+    margin-top: 80px; /* отступ, чтобы контент не уходил под хедер */
+    padding: 20px;
+}
+
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
