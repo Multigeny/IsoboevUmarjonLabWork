@@ -453,11 +453,11 @@ body {
     min-height: 100vh;
 }
 
-.header {
+.site-header {
     position: fixed;
     top: 0;
-    left: 0;
-    width: 100%;
+    left: 10%;
+    width: 80%;
     background: #1F3F68;
     color: white;
     padding: 20px;
@@ -466,13 +466,97 @@ body {
 
 .content {
     flex: 1;
-    margin-top: 80px; /* отступ, чтобы контент не уходил под хедер */
+    margin-top: 80px;
     padding: 20px;
 }
 
-.footer {
+.site-footer {
     background: #2c3e50;
     color: white;
     text-align: center;
     padding: 20px;
+}
+
+.Desktop1{
+    background-image: url("../img/Frame110.png");
+    height: 700px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 40% 60%;
+}
+
+.Desktop1 h1{
+    grid-row-start: 2;
+}
+
+
+.Desktop1 h3{
+    grid-row-start: 3;
+}
+
+
+
+.kard{
+    grid-row-start: 4;
+}
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 14px;
+    color: #666;
+    letter-spacing: 0.5px;
+}
+
+.input-group input {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 0;
+    font-size: 16px;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.2s ease;
+}
+
+.input-group input:focus {
+    border-bottom-color: #5A98D0;
+}
+
+/* Ряд с инпутами и кнопкой */
+.form-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Инпут-группы растягиваются */
+.input-group {
+    flex: 1;
+}
+
+/* Кнопка */
+.consult-btn {
+    background: #5A98D0;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    white-space: nowrap;
+}
+
+.consult-btn:hover {
+    background: #3a78b0;
+}
+
+/* Чтобы кнопка была на одном уровне с инпутами */
+.consult-btn {
+    align-self: flex-start;
+    margin-top: auto;
 }
