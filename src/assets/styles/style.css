@@ -2,15 +2,6 @@
 @import "./fonts.css";
 @import "./utils.css";
 
-.test {
-    color: yellow !important;
-}
-
-.test {
-    color: red !important;
-}
-
-
 * {
     margin: 0;
     padding: 0;
@@ -18,10 +9,10 @@
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     font-family: 'Inter', sans-serif;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
     background-color: #f5f5f5;
 }
 
@@ -32,7 +23,6 @@ body {
     height: 2px;
     background: linear-gradient(90deg, #5A98D0, #8E6CBF);
 }
-
 
 .text-paragraph {
     font-size: 16px;
@@ -66,20 +56,21 @@ body {
     margin: 15px 0 10px;
 }
 
-
-
 .site-header {
-    background: linear-gradient(135deg, #e8f0fe, #d4e4fc);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #1F3F68;
+    color: white;
     padding: 20px;
-    border-radius: 20px;
-    margin-bottom: 20px;
+    z-index: 100;
+    border-radius: 0;
 }
 
 .logo-area {
     margin-bottom: 15px;
 }
-
-
 
 .main-navigation {
     background: #ff6b6b;
@@ -110,7 +101,6 @@ body {
     color: #ff6b6b;
 }
 
-/* ===== ХЛЕБНЫЕ КРОШКИ ===== */
 .breadcrumbs {
     display: flex;
     align-items: center;
@@ -133,32 +123,26 @@ body {
 .breadcrumb-link {
     background: linear-gradient(135deg, #04472f 0%, #ffffff 100%);
     padding: 8px 16px;
-    position: relative;
     border-radius: 0px 20px 20px 0px;
     text-decoration: none;
     color: #04472f;
     font-weight: 500;
-
 }
-
 
 .current-page {
     background: linear-gradient(135deg, #1a4d3b 0%, #ffffff 100%);
     padding: 8px 16px;
-    margin: -15px;
     border-radius: 0px 20px 20px 0px;
     font-weight: 600;
     color: #04472f;
 }
 
-
 .main-content {
     background: #e9f5e9;
     padding: 25px;
     border-radius: 20px;
-    margin: 20px 0;
+    margin: 100px 20px 20px;
 }
-
 
 .welcome-section,
 .advantages-section,
@@ -172,7 +156,6 @@ body {
     margin-bottom: 25px;
 }
 
-
 .welcome-text {
     background: #ffeb9e;
     padding: 20px;
@@ -184,7 +167,6 @@ body {
     width: 100%;
     border-radius: 15px;
 }
-
 
 .advantage-card {
     background: #ffcd94;
@@ -212,7 +194,6 @@ body {
     margin-right: 10px;
 }
 
-
 .history-block,
 .team-sidebar {
     background: #ffb74d;
@@ -231,7 +212,6 @@ body {
     margin-top: 10px;
 }
 
-
 .newsletter-section {
     background: #a5d6a7;
 }
@@ -247,7 +227,6 @@ body {
     margin: 10px 0 5px;
     font-weight: 500;
 }
-
 
 .office-image {
     text-align: center;
@@ -279,7 +258,6 @@ body {
     color: #5A98D0;
 }
 
-
 .contact-sidebar {
     background: #ffb74d;
     padding: 20px;
@@ -291,7 +269,6 @@ body {
     margin-left: 20px;
     color: #1F3F68;
 }
-
 
 .form-field {
     border: 1px solid #356EAD;
@@ -310,7 +287,6 @@ body {
     border-color: #5A98D0;
 }
 
-
 .form-container {
     background-image: url('/src/assets/img/img.webp');
     background-size: cover;
@@ -319,7 +295,6 @@ body {
     padding: 30px;
     border-radius: 20px;
 }
-
 
 .form-container form {
     background: rgba(255, 255, 255, 0.85);
@@ -336,7 +311,6 @@ body {
     display: block;
     margin-bottom: 5px;
 }
-
 
 .submit-btn {
     background: linear-gradient(90deg, #5A98D0 0%, #8E6CBF 100%);
@@ -359,7 +333,6 @@ body {
     box-shadow: 5px 25px 55px rgba(16, 112, 177, 0.3);
 }
 
-/* ===== ПОДВАЛ ===== */
 .site-footer {
     background: linear-gradient(135deg, #1a4d3b, #0d2b20);
     padding: 30px;
@@ -400,105 +373,38 @@ body {
     padding-top: 15px;
 }
 
-
-@media (max-width: 768px) {
-    body {
-        padding: 10px;
-    }
-    
-    .main-title {
-        font-size: 40px;
-    }
-    
-    .section-title {
-        font-size: 28px;
-    }
-    
-    .nav-list {
-        flex-direction: column;
-        gap: 10px;
-        align-items: center;
-    }
-    
-    .breadcrumb-item,
-    .breadcrumb-link,
-    .current-page {
-        padding: 5px 12px;
-        font-size: 12px;
-    }
-    
-    .form-container {
-        padding: 15px;
-    }
-    
-    .submit-btn {
-        padding: 10px 30px;
-        width: 100%;
-    }
-}
-
-
-
-
-/* ----- Фиксированный хедер и прижатый футер ----- */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-
-.site-header {
-    position: fixed;
-    top: 0;
-    left: 10%;
-    width: 80%;
-    background: #1F3F68;
-    color: white;
-    padding: 20px;
-    z-index: 100;
-}
-
-.content {
-    flex: 1;
-    margin-top: 80px;
-    padding: 20px;
-}
-
-.site-footer {
-    background: #2c3e50;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-.Desktop1{
+.Desktop1 {
     background-image: url("../img/Frame110.png");
-    height: 700px;
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 20px;
     display: grid;
-    grid-template-rows: 1fr 1fr 1fr 1fr;
-    grid-template-columns: 40% 60%;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
 }
 
-.Desktop1 h1{
-    grid-row-start: 2;
+.Desktop1 h1 {
+    font-size: 48px;
+    color: #1F3F68;
+    grid-column: 1 / -1;
 }
 
-
-.Desktop1 h3{
-    grid-row-start: 3;
+.Desktop1 h3 {
+    font-size: 18px;
+    color: #333;
+    grid-column: 1 / -1;
 }
 
-
-
-.kard{
-    grid-row-start: 4;
+.kard {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
 }
+
 .input-group {
     display: flex;
     flex-direction: column;
@@ -525,7 +431,6 @@ body {
     border-bottom-color: #5A98D0;
 }
 
-/* Ряд с инпутами и кнопкой */
 .form-row {
     display: flex;
     align-items: flex-end;
@@ -533,12 +438,6 @@ body {
     flex-wrap: wrap;
 }
 
-/* Инпут-группы растягиваются */
-.input-group {
-    flex: 1;
-}
-
-/* Кнопка */
 .consult-btn {
     background: #5A98D0;
     color: white;
@@ -549,14 +448,186 @@ body {
     cursor: pointer;
     transition: background 0.2s ease;
     white-space: nowrap;
+    align-self: flex-start;
+    margin-top: auto;
 }
 
 .consult-btn:hover {
     background: #3a78b0;
 }
 
-/* Чтобы кнопка была на одном уровне с инпутами */
-.consult-btn {
-    align-self: flex-start;
-    margin-top: auto;
+@media (min-width: 768px) and (max-width: 1023px) {
+    .nav-list {
+        gap: 16px;
+    }
+    
+    .nav-item a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    
+    .main-title {
+        font-size: 44px;
+    }
+    
+    .section-title {
+        font-size: 30px;
+    }
+    
+    .Desktop1 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .Desktop1 h1 {
+        font-size: 36px;
+    }
+    
+    .form-row {
+        gap: 15px;
+    }
+    
+    .breadcrumb-link,
+    .current-page {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+    
+    .main-content {
+        margin-top: 80px;
+    }
+}
+
+@media (max-width: 767px) {
+    .site-header {
+        position: relative;
+        padding: 15px;
+    }
+    
+    .main-content {
+        margin: 20px;
+        padding: 15px;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    .nav-item a {
+        font-size: 16px;
+        padding: 8px 16px;
+    }
+    
+    .main-title {
+        font-size: 32px;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+    
+    .subsection-title {
+        font-size: 18px;
+    }
+    
+    .Desktop1 {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        margin: 10px;
+        text-align: center;
+    }
+    
+    .Desktop1 h1 {
+        font-size: 28px;
+    }
+    
+    .Desktop1 h3 {
+        font-size: 16px;
+    }
+    
+    .kard {
+        padding: 20px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .input-group {
+        width: 100%;
+    }
+    
+    .consult-btn {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+        margin-top: 10px;
+    }
+    
+    .submit-btn {
+        width: 100%;
+        padding: 12px;
+    }
+    
+    .breadcrumbs {
+        justify-content: center;
+    }
+    
+    .breadcrumb-link,
+    .current-page {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+    
+    .form-container {
+        padding: 15px;
+    }
+    
+    .welcome-section,
+    .advantages-section,
+    .about-section,
+    .newsletter-section,
+    .contact-info-section,
+    .contact-form-section {
+        padding: 15px;
+    }
+    
+    .advantage-card {
+        padding: 15px;
+    }
+    
+    .site-footer {
+        text-align: center;
+    }
+    
+    .site-footer .section-title {
+        text-align: center;
+    }
+    
+    .footer-contacts {
+        text-align: center;
+    }
+    
+    .contact-list {
+        padding: 0;
+    }
+    
+    .address-block,
+    .phones-block,
+    .online-block {
+        text-align: center;
+    }
+    
+    .phones-list,
+    .online-list,
+    .work-hours {
+        text-align: center;
+        list-style: none;
+        margin-left: 0;
+        padding: 0;
+    }
 }
