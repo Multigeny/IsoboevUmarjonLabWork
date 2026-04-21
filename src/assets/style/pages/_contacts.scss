@@ -1,0 +1,66 @@
+.contacts-title {
+    font-weight: 500;
+    font-size: 44px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.office-image {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.address-block,
+.phones-block,
+.online-block {
+    background: $orange-bg;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+
+    @include mobile {
+        text-align: center;
+    }
+}
+
+.phones-list,
+.online-list {
+    margin-left: 20px;
+    color: $primary-blue;
+
+    @include mobile {
+        text-align: center;
+        list-style: none;
+        margin-left: 0;
+        padding: 0;
+    }
+}
+
+.online-list a {
+    color: $primary-blue;
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+        color: $accent-blue;
+    }
+}
+
+.contact-sidebar {
+    background: $dark-orange;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.work-hours {
+    margin-left: 20px;
+    color: $primary-blue;
+
+    @include mobile {
+        text-align: center;
+        list-style: none;
+        margin-left: 0;
+        padding: 0;
+    }
+}

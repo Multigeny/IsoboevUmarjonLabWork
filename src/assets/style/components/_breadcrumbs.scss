@@ -1,0 +1,37 @@
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    margin: 15px 0 0;
+    flex-wrap: wrap;
+
+    @include mobile {
+        justify-content: center;
+    }
+}
+
+.breadcrumb-link {
+    background: linear-gradient(135deg, #04472f 0%, $white 100%);
+    padding: 8px 16px;
+    border-radius: 0px 20px 20px 0px;
+    text-decoration: none;
+    color: #04472f;
+    font-weight: 500;
+
+    @include mobile {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+}
+
+.current-page {
+    background: linear-gradient(135deg, #1a4d3b 0%, $white 100%);
+    padding: 8px 16px;
+    border-radius: 0px 20px 20px 0px;
+    font-weight: 600;
+    color: #04472f;
+
+    @include mobile {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+}

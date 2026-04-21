@@ -1,0 +1,50 @@
+.submit-btn {
+    background: linear-gradient(90deg, $accent-blue 0%, $accent-purple 100%);
+    box-shadow: 5px 20px 50px rgba(16, 112, 177, 0.2);
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    color: $white;
+    text-transform: uppercase;
+    padding: 12px 40px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: scale(1.02);
+        box-shadow: 5px 25px 55px rgba(16, 112, 177, 0.3);
+    }
+
+    @include mobile {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+.consult-btn {
+    background: $accent-blue;
+    color: $white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    white-space: nowrap;
+    align-self: flex-start;
+    margin-top: auto;
+
+    &:hover {
+        background: #3a78b0;
+    }
+
+    @include mobile {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+        margin-top: 10px;
+    }
+}
