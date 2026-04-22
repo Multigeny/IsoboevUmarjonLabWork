@@ -3,170 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Главная страница</title>
+    <title>IT Website - Лабораторная 7</title>
     <link rel="stylesheet" href="src/assets/styles/style.css">
 </head>
 <body>
-    <div class="Desktop1">
-    <h1>Development of mobile applications and web services of any complexity</h1>
-    <h3>We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices</h3>
-    
-    <div class="kard">
-        <p>Leave your contact we will call you back within 30 minutes</p>
-        
-        <div class="form-row">
-            <div class="input-group">
-                <label for="phone">Phone number</label>
-                <input type="tel" id="phone" placeholder="+7 (___) ___-__-__">
-            </div>
-            
-            <div class="input-group">
-                <label for="name">Full name</label>
-                <input type="text" id="name" placeholder="Ivan Ivanov">
-            </div>
-            
-            <button class="consult-btn">Get consultation</button>
-        </div>
-    </div>
-</div>
-    <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ШАПКА -->
+
     <header class="site-header">
-        <div class="logo-area">
-            <img src="https://via.placeholder.com/100x50" alt="Логотип" width="100">
-        </div>
-        
-        <!-- КРАСНЫЙ БЛОК: НАВИГАЦИЯ -->
-        <nav class="main-navigation">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="index.html">Главная</a></li>
-                <li class="nav-item"><a href="contacts.html">Контакты</a></li>
-            </ul>
-        </nav>
-        
-        <div class="breadcrumbs">
-            <span class="current-page">Главная</span>
+        <div class="header-container">
+            <div class="logo">IT WEBSITE</div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Услуги</a></li>
+                    <li><a href="#">Медиа</a></li>
+                    <li><a href="#">Кейсы</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-contacts">
+                <a href="tel:+71111111111" class="phone">+7 (111) 111-11-11</a>
+            </div>
         </div>
     </header>
-        <hr class="section-divider">
 
-    <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ОСНОВНОЕ СОДЕРЖИМОЕ -->
-    <main class="main-content">
-        
-        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ПРИВЕТСТВЕННАЯ СЕКЦИЯ -->
-        <section class="welcome-section">
-            <!-- КРАСНЫЙ БЛОК: ТЕКСТ ПРИВЕТСТВИЯ -->
-            <article class="welcome-text">
-                <h1 class="main-title">Добро пожаловать</h1>
-                <p class="text-paragraph">Это пример параграфа с произвольным текстом для демонстрации работы HTML разметки на главной странице.</p>
-            </article>
-            <!-- КРАСНЫЙ БЛОК: ИЗОБРАЖЕНИЕ -->
-            <div class="welcome-image">
-                <img src="https://via.placeholder.com/600x300" alt="Офис компании" width="100%">
+    <main>
+      <section class="hero-section">
+            
+            <div class="animated-bg">
+                <img src="src/assets/img/column-left.webp" class="bg-column col-left" alt="">
+                <img src="src/assets/img/column-right.webp" class="bg-column col-right" alt="">
+            </div>
+
+            <div class="hero-content">
+                <h1>Разработка мобильных приложений и веб-сервисов</h1>
+                <p>Мы создаем мобильные приложения для iOS и Android, которые переносят ваш бизнес в смартфоны ваших клиентов.</p>
+                <button class="btn-primary">Получить консультацию</button>
+            </div>
+
+            <div class="hero-image">
+                 <img src="src/assets/img/img.webp" alt="Мобильная разработка">
             </div>
         </section>
-        
-        <hr class="section-divider">
 
-        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ПРЕИМУЩЕСТВА -->
-        <section class="advantages-section">
-            <h2 class="section-title">Наши преимущества</h2>
-            
-            <!-- КРАСНЫЙ БЛОК: КАРТОЧКА ПРЕИМУЩЕСТВА 1 -->
-            <article class="advantage-card">
-                <h3 class="subsection-title">Качество и надёжность сервиса</h3>
-                <p class="text-paragraph">Мы лучшие, а остальные хавно, выберите нас</p>
-                <ul class="advantage-list">
-                    <li>Высокое качество</li>
-                    <li>Надёжность 24/7</li>
-                    <li>Поддержка клиентов</li>
-                </ul>
-            </article>
-            
-            <!-- КРАСНЫЙ БЛОК: КАРТОЧКА ПРЕИМУЩЕСТВА 2 -->
-            <article class="advantage-card">
-                <h3 class="subsection-title">Индивидуальный подход</h3>
-                <p class="text-paragraph">Учитываем все пожелания клиентов и предлагаем лучшие решения</p>
-                <img src="https://via.placeholder.com/150x100" alt="Индивидуальный подход">
-            </article>
-            
-            <!-- КРАСНЫЙ БЛОК: КАРТОЧКА ПРЕИМУЩЕСТВА 3 -->
-            <article class="advantage-card">
-                <h3 class="subsection-title">Доступные цены</h3>
-                <p class="text-paragraph">Гибкая система скидок для постоянных клиентов</p>
-                <form class="price-form">
-                    <label for="price-calc">Рассчитайте стоимость:</label>
-                    <input type="text" id="price-calc" placeholder="Ваш бюджет">
-                    <button type="button">Узнать</button>
+        <section class="stages-section">
+            <h2>Этапы разработки</h2>
+            <div class="stages-grid">
+                <article class="stage-card">
+                    <div class="icon">Анализ</div> 
+                    <h3>Анализ</h3>
+                    <p>Мы пишем техническое задание, учитывая бизнес-процессы и технологии заказчика.</p>
+                </article>
+                <article class="stage-card">
+                    <div class="icon">Дизайн</div>
+                    <h3>Дизайн</h3>
+                    <p>Адаптируем фирменный стиль под гайдлайны платформ. Рисуем удобные интерфейсы.</p>
+                </article>
+                <article class="stage-card">
+                    <div class="icon">Dev</div>
+                    <h3>Разработка</h3>
+                    <p>Создаем расширяемую архитектуру, пишем чистый и стабильный код.</p>
+                </article>
+                <article class="stage-card">
+                    <div class="icon">Тест</div>
+                    <h3>Тестирование</h3>
+                    <p>Проводим функциональное тестирование и исправляем баги. Адаптируем под разные разрешения.</p>
+                </article>
+                <article class="stage-card">
+                    <div class="icon">Запуск</div>
+                    <h3>Запуск</h3>
+                    <p>Оформляем страницу приложения и публикуем его в магазинах App Store и Google Play.</p>
+                </article>
+                <article class="stage-card">
+                    <div class="icon">Саппорт</div>
+                    <h3>Поддержка</h3>
+                    <p>Следим за стабильностью, обновляем приложение под новые устройства и версии iOS и Android.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Частые вопросы</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>Сколько времени займет разработка?</summary>
+                    <p>Сроки зависят от требований. Средние проекты занимают до 3 месяцев.</p>
+                </details>
+                <details>
+                    <summary>Сколько стоит мобильное приложение?</summary>
+                    <p>Стоимость зависит от сложности функционала. Напишите нам для оценки.</p>
+                </details>
+                <details>
+                    <summary>Предоставляете ли вы гарантию?</summary>
+                    <p>Да, мы обеспечиваем техническую поддержку и гарантируем качество кода.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="form-container">
+                <h2>Обсудить проект</h2>
+                <form action="#">
+                    <div class="input-group">
+                        <label>Номер телефона</label>
+                        <input type="tel" placeholder="+7 (999) 000-00-00">
+                    </div>
+                    <div class="input-group">
+                        <label>Ваше имя</label>
+                        <input type="text" placeholder="Иван Иванов">
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="mail@mail.com">
+                    </div>
+                    <button type="submit" class="btn-primary">Отправить заявку</button>
                 </form>
-            </article>
-        </section>
-        
-        <hr class="section-divider">
-
-        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: О КОМПАНИИ -->
-        <section class="about-section">
-            <h2 class="section-title">О компании</h2>
-            
-            <!-- КРАСНЫЙ БЛОК: ИСТОРИЯ -->
-            <article class="history-block">
-                <h3 class="subsection-title">Более 10 лет на рынке</h3>
-                <p class="text-paragraph">Мы начали свой путь в 2014 году и с тех пор постоянно растем и развиваемся.</p>
-                <ol class="history-list">
-                    <li>2014 - Открытие компании</li>
-                    <li>2017 - Расширение штата</li>
-                    <li>2020 - Выход на международный рынок</li>
-                </ol>
-            </article>
-            
-            <!-- КРАСНЫЙ БЛОК: КОМАНДА -->
-            <aside class="team-sidebar">
-                <h3 class="subsection-title">Наша команда</h3>
-                <p class="text-paragraph">Профессионалы с многолетним опытом</p>
-                <img src="https://via.placeholder.com/200x150" alt="Наша команда">
-            </aside>
-        </section>
-        
-        <hr class="section-divider">
-
-        <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ФОРМА ПОДПИСКИ -->
-        <section class="newsletter-section">
-            <h2 class="section-title">Подпишитесь на новости</h2>
-            
-            <!-- КРАСНЫЙ БЛОК: ФОРМА -->
-            <form class="subscription-form">
-                <label for="sub-name">Ваше имя:</label>
-                <input type="text" id="sub-name" class="form-field" placeholder="Иван Иванов">
-                
-                <label for="sub-email">Ваш email:</label>
-                <input type="email" id="sub-email" class="form-field" placeholder="ivan@example.com">
-                
-                <button type="submit" class="submit-btn">Подписаться</button>
-            </form>
+            </div>
         </section>
     </main>
-    
-    <hr class="section-divider">
 
-    <!-- ЖЁЛТО-ЗЕЛЁНЫЙ БЛОК: ПОДВАЛ -->
     <footer class="site-footer">
-        <div class="footer-contacts">
-            <h3 class="section-title">Контакты</h3>
-            <p class="text-paragraph">Свяжитесь с нами удобным способом</p>
-            
-            <!-- КРАСНЫЙ БЛОК: СПИСОК КОНТАКТОВ -->
-            <address class="contact-info">
-                <ul class="contact-list">
-                    <li>г. Москва, ул. Примерная</li>
-                    <li>+7 (999) 123-45-67</li>
-                    <li>info@example.com</li>
-                </ul>
-            </address>
-        </div>
-        
-        <hr class="footer-divider">
-        
-        <div class="footer-copyright">
-            <p class="text-paragraph">Все права защищены</p>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>IT WEBSITE</h4>
+                <p>Мы работаем по всему миру</p>
+            </div>
+            <div class="footer-col">
+                <p>itcompany@mail.com</p>
+                <p>г. Тюмень, ул. Перекопская 15а</p>
+            </div>
         </div>
     </footer>
 

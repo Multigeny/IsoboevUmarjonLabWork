@@ -1,0 +1,287 @@
+@import "fonts.css";
+
+/* ПЕРЕМЕННЫЕ */
+$primary: #1F3F68;    /* Темно-синий текст */
+$accent: #5A98D0;     /* Голубой (кнопки, ссылки) */
+$bg-light: #F4F6FA;   /* Светлый фон секций */
+$white: #ffffff;
+
+/* ОБЩИЕ СТИЛИ */
+body {
+    margin: 0;
+    padding-top: 80px; /* Отступ под шапку */
+    font-family: sans-serif;
+    color: $primary;
+    background-color: $white;
+}
+
+h1, h2, h3 { margin-top: 0; }
+p { line-height: 1.6; opacity: 0.8; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; padding: 0; margin: 0; }
+
+.btn-primary {
+    background-color: $accent;
+    color: $white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 5px 15px rgba(90, 152, 208, 0.3);
+    &:hover { opacity: 0.9; }
+}
+
+/* HEADER ШАПКА */
+.site-header {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 80px;
+    background: $white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    z-index: 1000;
+    display: flex; align-items: center;
+
+    .header-container {
+        width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px;
+        display: flex; justify-content: space-between; align-items: center;
+
+        .logo { font-weight: bold; font-size: 24px; color: $primary; }
+        
+        .main-nav ul {
+            display: flex; gap: 30px;
+            li a { 
+                font-size: 14px; 
+                &:hover { color: $accent; }
+            }
+        }
+        
+        .header-contacts .phone {
+            color: $accent; font-weight: bold;
+        }
+    }
+
+    /* Адаптив шапки */
+    @media (max-width: 768px) {
+        .main-nav { display: none; } /* Скрываем меню на планшете */
+    }
+}
+
+/*  HERO SECTION ПЕРВЫЙ ЭКРАН */
+
+.hero-section {
+    position: relative; 
+    overflow: hidden; /* Скрываем края колонок, которые выезжают */
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 60px 20px;
+    min-height: calc(100vh - 80px);
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 колонки: Текст | Картинка */
+    align-items: center; 
+    gap: 40px;
+
+    /* СТИЛИ ДЛЯ АНИМАЦИИ ФОНА (Лаба 6) */
+    .animated-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+        overflow: hidden; /* обрезаем все, что вылетает за пределы секции */
+
+        .bg-column {
+            position: absolute;
+            width: 320px; /* Сделаем колонки покрупнее для ПК */
+            object-fit: contain;
+            opacity: 0.35; /* Подоберем прозрачность, чтобы не мешали тексту */
+
+            /* АДАПТИВ ДЛЯ МОБИЛЬНЫХ*/
+            @media (max-width: 900px) {
+                 width: 150px;
+                 opacity: 0.2;
+                 &.col-left { 
+                     right: auto; left: -30px; top: -10%;
+                     animation-duration: 10s;
+                 }
+                 &.col-right { 
+                     left: auto; right: -30px; top: -20%;
+                     animation-duration: 12s;
+                 }
+            }
+
+            /* ПОЗИЦИЯ НА ПК В ПРАВОМ УГЛУ*/
+            
+            /* "Левая" из двух колонок чуть ближе к центру */
+            &.col-left {
+                top: -30%; /* Начальная позиция по вертикали */
+                right: 25%; /* Отступ справа */
+                /* Двигаем вверх-вниз (alternate) */
+                animation: scrollVertical 14s infinite alternate ease-in-out;
+            }
+
+            /* "Правая" колонка (в самом углу) */
+            &.col-right {
+                top: -50%; /* Начинаем выше, чтобы они двигались в разнобой */
+                right: -5%; /* Прижимаем к самому краю и чуть за него */
+                /* Двигаем в противофазе (alternate-reverse) */
+                animation: scrollVertical 18s infinite alternate-reverse ease-in-out;
+            }
+        }
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2; /* Текст поверх фона */
+        
+        h1 { font-size: 44px; margin-bottom: 20px; }
+        p { 
+            margin-bottom: 30px; 
+            max-width: 450px; 
+            /* Добавляем легкую подложку */
+            background: rgba(255, 255, 255, 0.7); 
+            backdrop-filter: blur(5px);
+            padding: 10px; 
+            border-radius: 10px;
+        }
+    }
+
+    .hero-image img {
+        width: 100%; max-width: 500px; border-radius: 20px;
+        position: relative; z-index: 2;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    }
+
+    /* АДАПТИВ HERO */
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr; /* Одна колонка */
+        text-align: center;
+        
+        .hero-content { 
+            order: 1; /* Текст СВЕРХУ */
+            h1 { font-size: 32px; }
+            p { margin: 0 auto 30px auto; }
+        }
+        
+        .hero-image {
+            order: 2; /* Картинка СНИЗУ */
+            margin-top: 20px;
+        }
+    }
+}
+
+/*STAGES SECTION ЭТАПЫ  GRID */
+.stages-section {
+    padding: 60px 20px;
+    max-width: 1200px; margin: 0 auto;
+    text-align: center;
+
+    h2 { margin-bottom: 40px; font-size: 32px; }
+
+    .stages-grid {
+        display: grid;
+        /* ПК 3 колонки */
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+
+        .stage-card {
+            background: $bg-light;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: left;
+            transition: transform 0.3s;
+            &:hover { transform: translateY(-5px); }
+
+            .icon { font-weight: bold; color: $accent; margin-bottom: 15px; }
+            h3 { font-size: 20px; margin-bottom: 10px; }
+            p { font-size: 14px; }
+        }
+    }
+
+    /* АДАПТИВ GRID */
+    @media (max-width: 768px) {
+        /* Планшет 2 колонки */
+        .stages-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 425px) {
+        /* Телефон 1 колонка */
+        .stages-grid { grid-template-columns: 1fr; }
+    }
+}
+
+/* --- FAQ SECTION --- */
+.faq-section {
+    padding: 60px 20px; max-width: 800px; margin: 0 auto;
+    
+    h2 { text-align: center; margin-bottom: 30px; }
+
+    details {
+        background: $bg-light;
+        margin-bottom: 15px; padding: 20px; border-radius: 10px;
+        summary {
+            font-weight: bold; cursor: pointer; position: relative; list-style: none;
+            &::after { content: '+'; position: absolute; right: 0; color: $accent; font-size: 20px; font-weight: bold;}
+        }
+        &[open] summary::after { content: '-'; }
+        p { margin-top: 10px; font-size: 14px; }
+    }
+}
+
+/*  FORM SECTION */
+.form-section {
+    background: url('../img/bg-form.jpg') no-repeat center/cover; /* Если есть фон */
+    padding: 60px 20px;
+    
+    .form-container {
+        max-width: 500px; margin: 0 auto;
+        background: $white; padding: 40px; border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+
+        h2 { margin-bottom: 30px; }
+        
+        .input-group {
+            margin-bottom: 20px;
+            label { display: block; margin-bottom: 5px; font-size: 12px; color: #999; }
+            input {
+                width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 10px; box-sizing: border-box;
+                &:focus { border-color: $accent; outline: none; }
+            }
+        }
+        button { width: 100%; }
+    }
+}
+
+/* FOOTER  */
+.site-footer {
+    background: $primary; color: $white; padding: 40px 20px;
+    
+    .footer-content {
+        max-width: 1200px; margin: 0 auto;
+        display: flex; justify-content: space-between;
+        
+        h4 { margin: 0 0 10px 0; color: $white; }
+        p { font-size: 14px; opacity: 0.7; margin: 5px 0; }
+    }
+
+    @media (max-width: 425px) {
+        .footer-content { flex-direction: column; gap: 20px; text-align: center; }
+    }
+}
+
+/* Анимации */
+@keyframes floatUp { 0% { transform: translateY(0); } 50% { transform: translateY(-20px); } 100% { transform: translateY(0); } }
+@keyframes floatDown { 0% { transform: translateY(0); } 50% { transform: translateY(20px); } 100% { transform: translateY(0); } }
+
+@keyframes scrollVertical {
+    0% {
+        /* Движение вверх + наклон */
+        transform: translateY(-80px) rotate(-15deg);
+    }
+    100% {
+        /* Движение вниз + тот же наклон */
+        transform: translateY(80px) rotate(-15deg);
+    }
+}
