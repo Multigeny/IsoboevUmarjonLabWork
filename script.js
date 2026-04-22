@@ -1,7 +1,7 @@
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init)
+    document.addEventListener('DOMContentLoaded', init);
 } else {
-    init()
+    init();
 }
 
 function init() {
@@ -14,111 +14,111 @@ function init() {
                 hasChildren: true,
                 items: [
                     {
-                        name: 'Ulgran1',
+                        name: 'Ulgran',
                         hasChildren: true,
                         items: [
-                            {
-                                name: 'SMT1',
-                                hasChildren: false,
-                                items: []
-                            },
-                            {
-                                name: 'SMT2',
-                                hasChildren: false,
-                                items: []
-                            }
+                            { name: 'Smth', hasChildren: false, items: [] },
+                            { name: 'Smth', hasChildren: false, items: [] }
                         ]
                     },
                     {
-                        name: 'Ulgran2',
+                        name: 'Vigro Mramor', 
+                        hasChildren: false,
+                        items: []
+                    },
+                    {
+                        name: 'Handmade',
                         hasChildren: true,
                         items: [
-                            {
-                                name: 'SMT3',
-                                hasChildren: false,
-                                items: []
-                            },
-                            {
-                                name: 'SMT4',
-                                hasChildren: false,
-                                items: []
-                            }
+                            { name: 'Smth', hasChildren: false, items: [] },
+                            { name: 'Smth', hasChildren: false, items: [] }
                         ]
                     }
                 ]
-            },{
+            },
+            {
                 name: 'Фильтры',
                 hasChildren: true,
                 items: [
                     {
-                        name: 'Ulgran3',
+                        name: 'Ulgran',
                         hasChildren: true,
                         items: [
-                            {
-                                name: 'SMT5',
-                                hasChildren: false,
-                                items: []
-                            },
-                            {
-                                name: 'SMT6',
-                                hasChildren: false,
-                                items: []
-                            }
+                            { name: 'Smth', hasChildren: false, items: [] },
+                            { name: 'Smth', hasChildren: false, items: [] }
                         ]
+                    },
+                    {
+                        name: 'Vigro Mramor',
+                        hasChildren: false,
+                        items: []
                     }
                 ]
             }
         ]
-    }
+    };
 
-
-    const items = new ListItems(document.getElementById('list-items'), data)
-
-
-  /*  items.render()*/
-    items.init()
-
-    /*console.log(items.renderTest(data));*/
+    const items = new ListItems(document.getElementById('list-items'), data);
+    items.render();
+    items.init();
 
     function ListItems(el, data) {
         this.el = el;
         this.data = data;
 
         this.init = function () {
-            const parents = this.el.querySelectorAll('[data-parent]')
-
+            const parents = this.el.querySelectorAll('[data-parent]');
             parents.forEach(parent => {
-                const open = parent.querySelector('[data-open]')
-
-                open.addEventListener('click', () => this.toggleItems(parent) )
-            })
-        }
+                const open = parent.querySelector('[data-open]');
+                if (open) {
+                    open.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        this.toggleItems(parent);
+                    });
+                }
+            });
+        };
 
         this.render = function () {
-            this.el.insertAdjacentHTML('beforeend', this.renderParent(this.data))
-        }
+            this.el.insertAdjacentHTML('beforeend', this.renderParent(this.data));
+        };
 
-        this.renderParent = function (data) {
-            //проверка всех элементов на hasChildren
-            //если hasChildren, то запускаем renderParent
-            //если !hasChildren, то запускаем renderChildren
-            //возвращает рендер родительского элемента
+        this.renderParent = function (element) {
+            let html = `
+                <div class="list-item" data-parent>
+                    <div class="list-item__inner" data-open>
+            `;
 
-        }
+            if (element.hasChildren) {
+                html += `<img src="img/chevron-down.png" class="list-item__arrow" alt="arrow">`;
+            } else {
+                html += `<span style="width: 16px; display:inline-block;"></span>`;
+            }
 
-        this.renderChildren = function (data) {
-            //вовзращает рендер элемента без вложенности
-        }
+            html += `<img src="img/folder.png" class="list-item__folder" alt="folder">`;
+            html += `<span class="list-item__text">${element.name}</span>`;
+            html += `</div>`;
+
+            if (element.hasChildren) {
+                html += `<div class="list-item__items">`;
+                html += this.renderChildren(element.items);
+                html += `</div>`;
+            }
+
+            html += `</div>`;
+            return html;
+        };
+
+        this.renderChildren = function (items) {
+            let html = '';
+            items.forEach(item => {
+                html += this.renderParent(item);
+            });
+            return html;
+        };
 
         this.toggleItems = function (parent) {
-            parent.classList.toggle('list-item_open')
-        }
-
-/*        this.renderTest = function (data) {
-            return `
-            <div class="test">${data.name}</div>
-            `
-        }*/
+            parent.classList.toggle('list-item_open');
+        };
     }
-
 }
