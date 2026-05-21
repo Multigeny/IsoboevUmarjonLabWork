@@ -1,24 +1,51 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
-      <link rel="stylesheet" href="assets/styles/style.css"></head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Builder - Лабораторная работа №12</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="index.js"></script>
+</head>
 <body>
-    <main>
-        <div id="game-wrap">
-          <div id="score">Счет: <span id="schet">0</span></div>
-          <table id="game"></table>
-        </div>
-        <div id="menu">
-          <div id="playButton" class="menuButton">Старт</div>
-          <div id="newGameButton" class="menuButton">Новая игра</div>
-        </div>
-    </main>
+    <div class="container">
+        <h1>🍕 Собери свою пиццу</h1>
 
-    <script src="./index.js"></script>
+        <div class="section">
+            <label>Выбери пиццу:</label>
+            <select id="pizzaType">
+                <option value="margherita">Маргарита (500₽, 300 ккал)</option>
+                <option value="pepperoni">Пепперони (800₽, 400 ккал)</option>
+                <option value="bavarian">Баварская (700₽, 450 ккал)</option>
+            </select>
+        </div>
+
+        <div class="section">
+            <label>Выбери размер:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="size" value="small" checked> Маленькая (+100₽, +100 ккал)</label>
+                <label><input type="radio" name="size" value="large"> Большая (+200₽, +200 ккал)</label>
+            </div>
+        </div>
+
+        <div class="section">
+            <label>Добавки:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" value="mozzarella"> Сливочная моцарелла (+50₽, +20 ккал)</label>
+                <label><input type="checkbox" value="cheeseBort"> Сырный борт (мал: +150₽ +50 ккал / бол: +300₽ +50 ккал)</label>
+                <label><input type="checkbox" value="cheddarParmesan"> Чеддер и пармезан (мал: +150₽ +50 ккал / бол: +300₽ +50 ккал)</label>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="updateBtn">🔄 Обновить</button>
+            <button id="resetBtn">🗑️ Сбросить</button>
+        </div>
+
+        <div class="result">
+            <h2>Твоя пицца:</h2>
+            <div id="pizzaInfo"></div>
+        </div>
+    </div>
 </body>
 </html>
