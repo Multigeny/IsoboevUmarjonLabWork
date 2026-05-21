@@ -3,49 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizza Builder - Лабораторная работа №12</title>
+    <title>Pizza Constructor</title>
     <link rel="stylesheet" href="index.css">
-    <script type="module" src="index.js"></script>
 </head>
 <body>
-    <div class="container">
-        <h1>🍕 Собери свою пиццу</h1>
-
-        <div class="section">
-            <label>Выбери пиццу:</label>
-            <select id="pizzaType">
-                <option value="margherita">Маргарита (500₽, 300 ккал)</option>
-                <option value="pepperoni">Пепперони (800₽, 400 ккал)</option>
-                <option value="bavarian">Баварская (700₽, 450 ккал)</option>
-            </select>
-        </div>
-
-        <div class="section">
-            <label>Выбери размер:</label>
-            <div class="radio-group">
-                <label><input type="radio" name="size" value="small" checked> Маленькая (+100₽, +100 ккал)</label>
-                <label><input type="radio" name="size" value="large"> Большая (+200₽, +200 ккал)</label>
+    <div class="pizza-modal">
+        
+        <div class="left-column">
+            <div class="pizza-options">
+                <div class="pizza-item">
+                    <img src="image/Пепперони.jpg" alt="Пепперони">
+                    <span>Пепперони</span>
+                </div>
+                <div class="pizza-item">
+                    <img src="image/Маргарита.jpg" alt="Маргарита">
+                    <span>Маргарита</span>
+                </div>
+                <div class="pizza-item">
+                    <img src="image/Баварская.jpg" alt="Баварская">
+                    <span>Баварская</span>
+                </div>
             </div>
         </div>
 
-        <div class="section">
-            <label>Добавки:</label>
-            <div class="checkbox-group">
-                <label><input type="checkbox" value="mozzarella"> Сливочная моцарелла (+50₽, +20 ккал)</label>
-                <label><input type="checkbox" value="cheeseBort"> Сырный борт (мал: +150₽ +50 ккал / бол: +300₽ +50 ккал)</label>
-                <label><input type="checkbox" value="cheddarParmesan"> Чеддер и пармезан (мал: +150₽ +50 ккал / бол: +300₽ +50 ккал)</label>
+        <div class="right-column">
+            
+            <div class="size-section">
+                <div class="section-header">
+                    <h2>Выберите размер</h2>
+                    <span class="info-icon">ⓘ</span>
+                </div>
+                <div class="size-toggle">
+                    <button class="size-btn active">Маленькая</button>
+                    <button class="size-btn">Большая</button>
+                </div>
             </div>
-        </div>
 
-        <div class="actions">
-            <button id="updateBtn">🔄 Обновить</button>
-            <button id="resetBtn">🗑️ Сбросить</button>
-        </div>
+            <div class="toppings-section">
+                <h2>Добавить по вкусу</h2>
+                <div class="toppings-grid">
+                    
+                    <label class="topping-card">
+                        <input type="checkbox" name="topping" value="cheese-border">
+                        <img src="image/Сырный бортик.jpg" alt="Сырный бортик">
+                        <span class="topping-name">Сырный<br>бортик</span>
+                        <span class="topping-price">189 ₽</span>
+                    </label>
 
-        <div class="result">
-            <h2>Твоя пицца:</h2>
-            <div id="pizzaInfo"></div>
+                    <label class="topping-card">
+                        <input type="checkbox" name="topping" value="mozzarella">
+                        <img src="image/Сливочная моцарелла.jpg" alt="Сливочная моцарелла">
+                        <span class="topping-name">Сливочная<br>моцарелла</span>
+                        <span class="topping-price">99 ₽</span>
+                    </label>
+
+                    <label class="topping-card">
+                        <input type="checkbox" name="topping" value="cheddar">
+                        <img src="image/Чеддер и пармезан.jpg" alt="Чеддер и пармезан">
+                        <span class="topping-name">Чеддер и<br>пармезан</span>
+                        <span class="topping-price">99 ₽</span>
+                    </label>
+
+                </div>
+            </div>
+
+            <div class="action-section">
+                <button class="add-to-cart-btn">
+                    Добавить в корзину за<br>
+                    <span class="btn-subtext">559 ₽ (900 кКалл)</span>
+                </button>
+            </div>
+
         </div>
     </div>
+<script type="module" src="index.js"></script>
 </body>
 </html>
