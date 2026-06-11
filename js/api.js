@@ -24,6 +24,7 @@ async function request(endpoint, options = {}) {
     if (!response.ok) {
         const error = await response.json();
         throw new Error(error.message || 'Ошибка запроса');
+        console.log(error);
     }
     return response.json();
 }
